@@ -1,0 +1,14 @@
+Stop
+No Entry
+No Parking
+SpeedLimit20
+SpeedLimit30
+SpeedLimit40
+SpeedLimit50
+SpeedLimit60
+SpeedLimit80
+Sharp Turn Left
+Sharp Turn Right
+Pedestrian Crossing
+Give Way
+School Ahead

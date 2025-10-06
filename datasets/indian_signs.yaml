@@ -1,0 +1,20 @@
+path: datasets/indian_signs
+train: images/train
+val: images/val
+names:
+  0: Stop
+  1: No Entry
+  2: No Parking
+  3: SpeedLimit20
+  4: SpeedLimit30
+  5: SpeedLimit40
+  6: SpeedLimit50
+  7: SpeedLimit60
+  8: SpeedLimit80
+  9: Sharp Turn Left
+  10: Sharp Turn Right
+  11: Pedestrian Crossing
+  12: Give Way
+  13: School Ahead
+
+
